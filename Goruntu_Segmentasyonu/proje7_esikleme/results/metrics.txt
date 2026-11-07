@@ -1,0 +1,8 @@
+
+=== duzgun1 (duzgun) | Otsu eşiği: 136 ===
+  [Otsu    ] Beyaz oran: %  8.7 | Nesne:   34 | Gürültü (küçük bileşen):    0
+  [Adaptif ] Beyaz oran: %  6.2 | Nesne:   34 | Gürültü (küçük bileşen):    0
+
+=== duzensiz1 (duzensiz) | Otsu eşiği: 127 ===
+  [Otsu    ] Beyaz oran: % 47.4 | Nesne:  100 | Gürültü (küçük bileşen):   83
+  [Adaptif ] Beyaz oran: %  5.3 | Nesne:   39 | Gürültü (küçük bileşen):    0
