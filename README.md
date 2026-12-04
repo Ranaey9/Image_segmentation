@@ -1,4 +1,4 @@
-# Image Segmentation
+# Image Segmentation 
 
 An image segmentation project written in Python that partitions images into distinct, meaningful regions.
 
@@ -47,4 +47,5 @@ Add example input and output images here, for instance:
 ## Author
 
 **Rana Ayoub**
+
 [GitHub](https://github.com/Ranaey9)
